@@ -1,0 +1,1988 @@
+{
+  "total_timestamp": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "total_order_finished": [
+    "boiled_mushroom"
+  ],
+  "total_score": 20,
+  "total_action_list": [
+    [
+      {
+        "timestamp": 6,
+        "action": "pickup(mushroom,counter)"
+      },
+      {
+        "timestamp": 8,
+        "action": "put_obj_in_utensil(pot0)"
+      },
+      {
+        "timestamp": 10,
+        "action": "cook(pot0)"
+      },
+      {
+        "timestamp": 14,
+        "action": "pickup(boiled_mushroom,pot0)"
+      },
+      {
+        "timestamp": 16,
+        "action": "deliver_soup()"
+      }
+    ],
+    [
+      {
+        "timestamp": 2,
+        "action": "pickup(mushroom,ingredient_dispenser)"
+      },
+      {
+        "timestamp": 4,
+        "action": "place_obj_on_counter()"
+      }
+    ]
+  ],
+  "content": [
+    {
+      "timestamp": 0,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 1,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 2,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "pickup(mushroom,ingredient_dispenser)"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "pickup(mushroom,ingredient_dispenser)"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "pickup(mushroom,ingredient_dispenser)"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 3,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 4,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "place_obj_on_counter()"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "place_obj_on_counter()"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "place_obj_on_counter()"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 5,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 6,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "pickup(mushroom,counter)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "pickup(mushroom,counter)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "pickup(mushroom,counter)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 7,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 8,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "put_obj_in_utensil(pot0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "put_obj_in_utensil(pot0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "put_obj_in_utensil(pot0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 9,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 10,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "cook(pot0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "cook(pot0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "cook(pot0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 11,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 12,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 13,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 14,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "pickup(boiled_mushroom,pot0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "pickup(boiled_mushroom,pot0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "pickup(boiled_mushroom,pot0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 15,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 16,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "deliver_soup()",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "deliver_soup()"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "deliver_soup()"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 17,
+      "order_list": [
+        "boiled_mushroom"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 20,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    }
+  ]
+}

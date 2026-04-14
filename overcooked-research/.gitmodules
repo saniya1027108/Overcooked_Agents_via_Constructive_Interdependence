@@ -1,0 +1,9 @@
+[submodule "Collab-Overcooked"]
+	path = Collab-Overcooked
+	url = https://github.com/YusaeMeow/Collab-Overcooked.git
+[submodule "coop-eval-user-study"]
+	path = coop-eval-user-study
+	url = https://github.com/upasana27/coop-eval-user-study.git
+[submodule "interdependence-overcooked"]
+	path = interdependence-overcooked
+	url = https://github.com/shekharashishraj/interdependence-overcooked.git

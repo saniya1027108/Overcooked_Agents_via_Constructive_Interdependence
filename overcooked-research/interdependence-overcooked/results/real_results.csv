@@ -1,0 +1,2 @@
+model,order,file,succeeded,total_score,constructive,non_constructive,looping,irrelevant,total_interdependencies,total_triggered_placements,interdependence_density,accepted_dependency_rate
+gpt-4o,boiled_egg,experiment_2026-03-28_10-35-47_boiled_egg.json,True,20,1,0,0,0,1,1,1.0,1.0

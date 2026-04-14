@@ -1,0 +1,171 @@
+
+================================================================================
+COLLABORATIVE PLAN: Agents share work via counter handoff
+================================================================================
+
+📋 Goal: delivered(dish_1)
+
+🔧 Initial State (3 predicates):
+  • empty_hand(agent_0)
+  • empty_hand(agent_1)
+  • utensil_empty(pot)
+
+--------------------------------------------------------------------------------
+Step 1 [agent_0]: PICKUP_INGREDIENT
+Parameters: {'agent': 'agent_0', 'ingredient': 'egg_1'}
+
+  📌 Preconditions (1):
+    ✓ empty_hand(agent_0)
+
+  📤 Effects:
+    Add (1):
+      + holding(agent_0, egg_1)
+    Delete (1):
+      - empty_hand(agent_0)
+
+  ✅ Action applied successfully!
+  🎯 Goal progress: Agent has egg, moving to utensil
+
+--------------------------------------------------------------------------------
+Step 2 [agent_0]: PLACE_IN_UTENSIL
+Parameters: {'agent': 'agent_0', 'object': 'egg_1', 'utensil': 'pot'}
+
+  📌 Preconditions (2):
+    ✓ utensil_empty(pot)
+    ✓ holding(agent_0, egg_1)
+
+  📤 Effects:
+    Add (2):
+      + in_utensil(egg_1, pot)
+      + empty_hand(agent_0)
+    Delete (2):
+      - utensil_empty(pot)
+      - holding(agent_0, egg_1)
+
+  ✅ Action applied successfully!
+  🎯 Goal progress: Cooking in progress...
+
+--------------------------------------------------------------------------------
+Step 3 [system]: WAIT_AND_COOK
+Parameters: {'object': 'egg_1', 'utensil': 'pot'}
+
+  📌 Preconditions (1):
+    ✓ in_utensil(egg_1, pot)
+
+  📤 Effects:
+    Add (2):
+      + cooked(egg_1)
+      + utensil_ready(pot, egg_1)
+
+  ✅ Action applied successfully!
+  🎯 Goal progress: Egg cooked, preparing for delivery
+
+--------------------------------------------------------------------------------
+Step 4 [agent_0]: PICKUP_FROM_UTENSIL
+Parameters: {'agent': 'agent_0', 'object': 'egg_1', 'utensil': 'pot'}
+
+  📌 Preconditions (2):
+    ✓ empty_hand(agent_0)
+    ✓ utensil_ready(pot, egg_1)
+
+  📤 Effects:
+    Add (2):
+      + utensil_empty(pot)
+      + holding(agent_0, egg_1)
+    Delete (3):
+      - in_utensil(egg_1, pot)
+      - empty_hand(agent_0)
+      - utensil_ready(pot, egg_1)
+
+  ✅ Action applied successfully!
+  🎯 Goal progress: Egg cooked, preparing for delivery
+
+--------------------------------------------------------------------------------
+Step 5 [agent_0]: PLACE_ON_COUNTER
+Parameters: {'agent': 'agent_0', 'object': 'egg_1'}
+
+  📌 Preconditions (1):
+    ✓ holding(agent_0, egg_1)
+
+  📤 Effects:
+    Add (2):
+      + empty_hand(agent_0)
+      + on_counter(egg_1)
+    Delete (1):
+      - holding(agent_0, egg_1)
+
+  ✅ Action applied successfully!
+
+  🔗 TRIGGER: Counter handoff initiated!
+     → Object placed on counter for partner to pickup
+  🎯 Goal progress: Handoff point - waiting for agent_1 to pickup
+
+--------------------------------------------------------------------------------
+Step 6 [agent_1]: PICKUP_FROM_COUNTER
+Parameters: {'agent': 'agent_1', 'object': 'egg_1'}
+
+  📌 Preconditions (2):
+    ✓ empty_hand(agent_1)
+    ✓ on_counter(egg_1)
+
+  📤 Effects:
+    Add (1):
+      + holding(agent_1, egg_1)
+    Delete (2):
+      - empty_hand(agent_1)
+      - on_counter(egg_1)
+
+  ✅ Action applied successfully!
+
+  🤝 CONSTRUCTIVE INTERDEPENDENCE DETECTED!
+     → Agent agent_1 picks up object placed by partner
+     → Agent agent_1 depends on partner's previous action
+  🎯 Goal progress: Egg cooked, preparing for delivery
+
+--------------------------------------------------------------------------------
+Step 7 [agent_1]: FILL_DISH
+Parameters: {'agent': 'agent_1', 'object': 'egg_1', 'dish': 'dish_1'}
+
+  📌 Preconditions (1):
+    ✓ holding(agent_1, egg_1)
+
+  📤 Effects:
+    Add (2):
+      + in_dish(egg_1, dish_1)
+      + holding(agent_1, dish_1)
+    Delete (1):
+      - holding(agent_1, egg_1)
+
+  ✅ Action applied successfully!
+  🎯 Goal progress: 1 step away (agent_1 holding dish, needs to deliver)
+
+--------------------------------------------------------------------------------
+Step 8 [agent_1]: DELIVER_DISH
+Parameters: {'agent': 'agent_1', 'dish': 'dish_1'}
+
+  📌 Preconditions (1):
+    ✓ holding(agent_1, dish_1)
+
+  📤 Effects:
+    Add (2):
+      + empty_hand(agent_1)
+      + delivered(dish_1)
+    Delete (1):
+      - holding(agent_1, dish_1)
+
+  ✅ Action applied successfully!
+
+  🎯 ✨ GOAL ACHIEVED: delivered(dish_1) ✨
+
+================================================================================
+📊 EXECUTION SUMMARY
+================================================================================
+Steps completed: 8/8
+Counter handoffs (triggers): 1
+Constructive interdependencies (accepted): 1
+CI Density: 1/1 = 1.00
+Acceptance Rate: 1/1 = 1.00
+Final state size: 6 predicates
+================================================================================
+
+✅ COLLABORATIVE PLAN: Goal achieved!

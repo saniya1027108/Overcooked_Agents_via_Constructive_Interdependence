@@ -1,0 +1,4608 @@
+{
+  "total_timestamp": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "total_order_finished": [
+    "baked_bell_pepper_soup"
+  ],
+  "total_score": 20,
+  "total_action_list": [
+    [
+      {
+        "timestamp": 1,
+        "action": "pickup(bell_pepper,ingredient_dispenser)"
+      },
+      {
+        "timestamp": 2,
+        "action": "put_obj_in_utensil(cutting_board0)"
+      },
+      {
+        "timestamp": 3,
+        "action": "cut(cutting_board0)"
+      },
+      {
+        "timestamp": 4,
+        "action": "pickup(bell_pepper_slices,cutting_board0)"
+      },
+      {
+        "timestamp": 5,
+        "action": "put_obj_in_utensil(oven0)"
+      },
+      {
+        "timestamp": 6,
+        "action": "bake(oven0)"
+      },
+      {
+        "timestamp": 7,
+        "action": "pickup(baked_bell_pepper_slices,oven0)"
+      },
+      {
+        "timestamp": 8,
+        "action": "place_obj_on_counter()"
+      }
+    ],
+    [
+      {
+        "timestamp": 35,
+        "action": "pickup(baked_bell_pepper_slices,counter)"
+      },
+      {
+        "timestamp": 36,
+        "action": "put_obj_in_utensil(pot0)"
+      },
+      {
+        "timestamp": 37,
+        "action": "cook(pot0)"
+      },
+      {
+        "timestamp": 38,
+        "action": "pickup(dish,dish_dispenser)"
+      },
+      {
+        "timestamp": 39,
+        "action": "fill_dish_with_food(pot0)"
+      },
+      {
+        "timestamp": 40,
+        "action": "deliver_soup()"
+      }
+    ]
+  ],
+  "content": [
+    {
+      "timestamp": 0,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 1,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "pickup(bell_pepper,ingredient_dispenser)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "pickup(bell_pepper,ingredient_dispenser)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "pickup(bell_pepper,ingredient_dispenser)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 2,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "put_obj_in_utensil(cutting_board0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "put_obj_in_utensil(cutting_board0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "put_obj_in_utensil(cutting_board0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 3,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "cut(cutting_board0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "cut(cutting_board0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "cut(cutting_board0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 4,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "pickup(bell_pepper_slices,cutting_board0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "pickup(bell_pepper_slices,cutting_board0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "pickup(bell_pepper_slices,cutting_board0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 5,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "put_obj_in_utensil(oven0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "put_obj_in_utensil(oven0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "put_obj_in_utensil(oven0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 6,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "bake(oven0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "bake(oven0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "bake(oven0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 7,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "pickup(baked_bell_pepper_slices,oven0)",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "pickup(baked_bell_pepper_slices,oven0)"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "pickup(baked_bell_pepper_slices,oven0)"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 8,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "place_obj_on_counter()",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "place_obj_on_counter()"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "place_obj_on_counter()"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 9,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 10,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 11,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 12,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 13,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 14,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 15,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 16,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 17,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 18,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 19,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 20,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 21,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 22,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 23,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 24,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 25,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 26,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 27,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 28,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 29,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 30,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 31,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 32,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 33,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 34,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 35,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "pickup(baked_bell_pepper_slices,counter)"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "pickup(baked_bell_pepper_slices,counter)"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "pickup(baked_bell_pepper_slices,counter)"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 36,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "put_obj_in_utensil(pot0)"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "put_obj_in_utensil(pot0)"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "put_obj_in_utensil(pot0)"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 37,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "cook(pot0)"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "cook(pot0)"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "cook(pot0)"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 38,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "pickup(dish,dish_dispenser)"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "pickup(dish,dish_dispenser)"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "pickup(dish,dish_dispenser)"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 39,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "fill_dish_with_food(pot0)"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "fill_dish_with_food(pot0)"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "fill_dish_with_food(pot0)"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 40,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "deliver_soup()"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 0,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "deliver_soup()"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "deliver_soup()"
+          ]
+        ],
+        "original_log": ""
+      }
+    },
+    {
+      "timestamp": 41,
+      "order_list": [
+        "baked_bell_pepper_soup"
+      ],
+      "actions": [
+        "[NONE]",
+        "[NONE]"
+      ],
+      "map": "XXXPX\nI X1X\nC2X X\nD X O\nXBXSX",
+      "statistical_data": {
+        "score": 20,
+        "communication": [
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          },
+          {
+            "call": 0,
+            "turn": [],
+            "token": []
+          }
+        ],
+        "error": [
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          },
+          {
+            "format_error": {
+              "error_num": 0,
+              "error_message": []
+            },
+            "validator_error": {
+              "error_num": 0,
+              "error_message": []
+            }
+          }
+        ],
+        "error_correction": [
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          },
+          {
+            "format_correction": {
+              "correction_num": 0,
+              "correction_tokens": []
+            },
+            "validator_correction": {
+              "correction_num": 0,
+              "reflection_obtain": [],
+              "correction_tokens": []
+            }
+          }
+        ]
+      },
+      "content": {
+        "observation": [
+          [],
+          []
+        ],
+        "reflection": [
+          [],
+          []
+        ],
+        "content": [
+          [
+            {
+              "agent": 0,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ],
+          [
+            {
+              "agent": 1,
+              "say": "[NOTHING]",
+              "plan": "[NONE]"
+            }
+          ]
+        ],
+        "action_list": [
+          [
+            "[NONE]"
+          ],
+          [
+            "[NONE]"
+          ]
+        ],
+        "original_log": ""
+      }
+    }
+  ]
+}

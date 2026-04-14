@@ -1,0 +1,89 @@
+
+🎯 STRIPS Representation Demo - Corrected Version
+======================================================================
+======================================================================
+SOLO PLAN: Agent 0 does everything
+======================================================================
+
+Initial State (3 predicates):
+  empty_hand(agent_0)
+  empty_hand(agent_1)
+  utensil_empty(pot)
+
+Step 1 [agent_0 ]: pickup_ingredient
+  ✓ Applied successfully
+
+Step 2 [agent_0 ]: place_in_utensil
+  ✓ Applied successfully
+
+Step 3 [system  ]: wait_and_cook
+  ✓ Applied successfully
+
+Step 4 [agent_0 ]: pickup_from_utensil
+  ✓ Applied successfully
+
+Step 5 [agent_0 ]: fill_dish
+  ✓ Applied successfully
+
+Step 6 [agent_0 ]: deliver_dish
+  ✓ Applied successfully
+
+======================================================================
+Execution: 6/6 steps completed
+Counter Handoffs: 0 (solo work)
+Constructive Interdependencies: 0
+======================================================================
+
+✅ SOLO PLAN: Goal achieved!
+
+======================================================================
+COLLABORATIVE PLAN: Agents share work via counter handoff
+======================================================================
+
+Initial State (3 predicates):
+  empty_hand(agent_0)
+  empty_hand(agent_1)
+  utensil_empty(pot)
+
+Step 1 [agent_0 ]: pickup_ingredient
+  ✓ Applied successfully
+
+Step 2 [agent_0 ]: place_in_utensil
+  ✓ Applied successfully
+
+Step 3 [system  ]: wait_and_cook
+  ✓ Applied successfully
+
+Step 4 [agent_0 ]: pickup_from_utensil
+  ✓ Applied successfully
+
+Step 5 [agent_0 ]: place_on_counter
+  ✓ Applied successfully
+  🔗 TRIGGER: Counter handoff initiated
+
+Step 6 [agent_1 ]: pickup_from_counter
+  ✓ Applied successfully
+  🤝 INTERDEPENDENCE DETECTED!
+
+Step 7 [agent_1 ]: fill_dish
+  ✓ Applied successfully
+
+Step 8 [agent_1 ]: deliver_dish
+  ✓ Applied successfully
+
+======================================================================
+Execution: 8/8 steps completed
+Counter Handoffs (Triggers): 1
+Constructive Interdependencies (Accepted): 1
+CI Density: 1/1 = 1.0
+Acceptance Rate: 1/1 = 1.0
+======================================================================
+
+✅ COLLABORATIVE PLAN: Goal achieved!
+
+======================================================================
+KEY INSIGHT:
+Both plans achieve the goal, but collaborative plan has CI=1
+This demonstrates: High task success can occur with OR without
+genuine collaboration (interdependence)!
+======================================================================
